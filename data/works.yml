@@ -717,6 +717,15 @@
   flyer: /img/works/2026-12-12.jpg
   flyer_alt: 39noPops vol.22 フライヤー
   issue: 11
+- date: 2026-12-27
+  title: 〆ボカ
+  kind: club
+  venue: 渋谷 PUBLIC PUBLIC
+  tickets:
+  - url: https://twipla.jp/events/753842
+  flyer: /img/works/2026-12-27.jpg
+  flyer_alt: 〆ボカ フライヤー
+  issue: 12
 - date: 2026-12-30
   kind: club
   issue: 4
